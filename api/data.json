@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": "u_1774004819356",
+      "name": "Test",
+      "email": "test@example.com",
+      "passwordHash": "$2b$10$y2G0wLUFXThdbOkoG1ZTCu4OnPZbmK9ArDOTGxmINPmzfm9HiypnC"
+    },
+    {
+      "id": "u_1775124266578",
+      "name": "victor",
+      "email": "agaga@yandex.ru",
+      "passwordHash": "$2b$10$N5xcsaGwaw0lmtwRQX23juZfsMYBuyVeMBwP/futuPa5pIRAYKLqi"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Смартфон Pixel 9",
+      "description": "Флагманский смартфон с отличной камерой",
+      "price": 79990,
+      "imageUrl": "https://picsum.photos/seed/pixel/600/400"
+    },
+    {
+      "id": "p2",
+      "name": "Ноутбук ProBook 14",
+      "description": "Легкий ноутбук для работы и учебы",
+      "price": 109990,
+      "imageUrl": "https://picsum.photos/seed/laptop/600/400"
+    },
+    {
+      "id": "p3",
+      "name": "Беспроводные наушники AirSound",
+      "description": "Шумоподавление и 30 часов автономной работы",
+      "price": 15990,
+      "imageUrl": "https://picsum.photos/seed/headphones/600/400"
+    },
+    {
+      "id": "p4",
+      "name": "Смарт-часы FitOne",
+      "description": "Мониторинг здоровья и уведомления",
+      "price": 12990,
+      "imageUrl": "https://picsum.photos/seed/watch/600/400"
+    }
+  ],
+  "carts": {
+    "u_1774004819356": [
+      {
+        "productId": "p1",
+        "quantity": 1
+      }
+    ],
+    "u_1775124266578": [
+      {
+        "productId": "p1",
+        "quantity": 2
+      },
+      {
+        "productId": "p3",
+        "quantity": 1
+      }
+    ]
+  }
+}
